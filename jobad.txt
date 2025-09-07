@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Opportunity - Personal/Clinic Assistant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #0056b3;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0056b3;
+      margin-top: 1.5rem;
+    }
+    ul {
+      margin-left: 1.5rem;
+    }
+    .highlight {
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      margin: 2rem 0;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Unique Opportunity: Personal/Clinic Assistant</h1>
+    <p>for a Leading London Orthodontist in Aligners and Digital Orthodontics</p>
+  </header>
+
+  <main>
+    <p>We are seeking a dedicated and ambitious <span class="highlight">Personal/Clinic Assistant</span> 
+    to join our high-end orthodontic practice in Chelsea, London. This is a unique opportunity 
+    to work directly with a highly-regarded specialist and gain unparalleled experience.</p>
+
+    <h2>What you'll be doing:</h2>
+    <ul>
+      <li>Assisting personally during clinical days.</li>
+      <li>Taking and editing clinical photographs and digital scans.</li>
+      <li>Managing patient notes and clinical reports.</li>
+      <li>Assisting with social media education and content in the field of orthodontics.</li>
+      <li>Learning and executing digital orthodontics and clear aligner treatment planning.</li>
+    </ul>
+
+    <p><span class="highlight">This is not a typical dental assistant role.</span> 
+    You will not be responsible for clinic setup or decontamination duties. 
+    Instead, you'll be focused on high-level clinical, digital, and administrative tasks.</p>
+
+    <h2>Why this role is special:</h2>
+    <ul>
+      <li>Direct mentorship from an established professional in the field of Digital Orthodontics.</li>
+      <li>Involvement in clinical days, lectures, workshops, and events.</li>
+      <li>An incredible chance to learn expert clinical tips and skills.</li>
+      <li>Potential for career progression to work in a digital orthodontic company.</li>
+      <li>A possible path to work as a dentist once you are registered in the UK.</li>
+    </ul>
+
+    <h2>Compensation & Progression</h2>
+    <p>Salary will be based on your experience and qualifications, starting at a 
+    competitive nurse hourly rate with future progression based on performance 
+    and responsibilities.</p>
+
+    <h2>Requirements:</h2>
+    <ul>
+      <li>Due to the nature of our work with children and to maintain a comfortable clinical environment, we are seeking a <span class="highlight">female assistant</span>.</li>
+      <li>Based in London.</li>
+      <li>Have a dentist qualification (ideally from outside the UK and currently in the process of UK registration).</li>
+    </ul>
+
+    <p>This is a rare opportunity to accelerate your career and learn from the best in the field.</p>
+
+    <h2>How to Apply</h2>
+    <p>Please send your CV and a short cover letter on WhatsApp or Telegram:</p>
+    <p><strong>📱 07454632509</strong></p>
+  </main>
+
+  <footer>
+    <p>© 2025 Orthodontic Practice - Chelsea, London</p>
+  </footer>
+</body>
+</html>
+
+
